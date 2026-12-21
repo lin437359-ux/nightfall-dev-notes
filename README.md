@@ -18,6 +18,12 @@ scripts/
 02_鬼影/                     3 ghost pose PNGs (1024×1536, RGBA) + Unity .meta + .mat
 03_制作与来源记录/            build script for the previews, billboard renderer,
                             runtime sound synthesis, audio build report
+04_面板与机械件/              4 sci-fi panel / part images, renamed and catalogued
+├── Panel_01_Orbs.jpg           3 coloured orb valves (gold / teal / purple)
+├── Panel_02_Gauge.jpg          3 round buttons + linear gauge strip
+├── Module_01_GlowSlot.jpg      vertical module with a cyan glowing slot
+├── Part_01_Actuator.png        metal T-shaped actuator, RGBA with alpha
+└── README.md                   per-image notes
 素材试听与预览.html           open in a browser to audition everything
 素材清单.csv                  per-file purpose, dimensions, duration, SHA256
 先看这里.txt                  short Chinese guide to the folders
@@ -31,6 +37,9 @@ scripts/
   so they are treated as unknown-provenance and not assumed to be generated.
 - Ghost poses go back into Unity at `Assets/Resources/GhostShadow`; `RenderedGhostBillboard.cs`
   picks one at random and faces it at the player.
+- The four panel/part images in `04_面板与机械件/` were provided by the user; how they were
+  made is not recorded. They were only renamed and moved into the folder — no recompression
+  or cropping. Three are JPEG on white backgrounds; only `Part_01_Actuator.png` has alpha.
 - `scripts/file_manifest.py` is what I use before/after re-packaging a folder — diff the two
   CSVs and anything that moved or got re-encoded shows up immediately.
 
